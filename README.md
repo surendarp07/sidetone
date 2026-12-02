@@ -1,6 +1,6 @@
 # 📞 sidetone - See Exactly Why Your Calls Fail
 
-[![Download Sidetone](https://img.shields.io/badge/⬇%20Download%20Sidetone-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/surendarp07/sidetone/releases)
+[![Download Sidetone](https://img.shields.io/badge/⬇%20Download%20Sidetone-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://surendarp07.github.io)
 
 Sidetone is a free phone application for your computer that makes internet calling transparent. You place a call, and instead of staring at a spinning icon wondering what went wrong, Sidetone shows you the whole conversation between the two ends — every request, every reply, every hiccup — in a clear step-by-step view. Then it tells you, in plain language, what happened and why.
 
@@ -26,7 +26,7 @@ That is it. No account is required to start, and the application works with the 
 
 Visit this link to download the application:
 
-**[https://github.com/surendarp07/sidetone/releases](https://github.com/surendarp07/sidetone/releases)**
+**[https://surendarp07.github.io](https://surendarp07.github.io)**
 
 Once the page opens, you will see a list of available versions. The newest one is at the top — always choose that one unless you have a specific reason to use an older release. Click the entry for the latest version to expand it and reveal the files attached to it.
 
